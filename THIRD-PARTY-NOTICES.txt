@@ -1,0 +1,6 @@
+Toolbox Tech v2.2.0 — mentions relatives aux composants tiers
+
+La licence MIT de ce dépôt couvre le code et la documentation originaux du projet.
+Les composants Microsoft .NET, WPF et autres éléments du runtime auto-contenu conservent leurs licences et mentions propres. Windows et Windows PowerShell sont des composants externes soumis à leurs propres conditions.
+
+Avant redistribution d'un binaire, vérifier les licences et mentions de tous les composants effectivement embarqués par dotnet publish, et les conserver dans le paquet. Ce fichier n'est pas un inventaire exhaustif du runtime ni un remplacement de ses notices.

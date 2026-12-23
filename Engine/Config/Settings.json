@@ -1,0 +1,52 @@
+{
+  "_schemaVersion": "2.1",
+  "Paths": {
+    "LogsDir": "Logs",
+    "ReportsDir": "Reports"
+  },
+  "Logging": {
+    "RetentionDays": 30,
+    "MaxLogFiles": 100
+  },
+  "Security": {
+    "AllowWifiPasswordReveal": false,
+    "RequireConfirmForSensitiveActions": true,
+    "RequireDoubleConfirmForDataLoss": true,
+    "AutoElevateAtStartup": false,
+    "AllowSplitContextUserWrites": false
+  },
+  "Network": {
+    "ConnectivityTargets": [
+      "1.1.1.1",
+      "8.8.8.8"
+    ],
+    "DnsTestDomains": [
+      "www.microsoft.com",
+      "www.google.com"
+    ],
+    "HttpTestUrl": "http://www.msftconnecttest.com/connecttest.txt",
+    "PingCount": 2,
+    "CommandTimeoutSeconds": 30
+  },
+  "Thresholds": {
+    "DiskFreeWarnPercent": 15,
+    "DiskFreeCritPercent": 5,
+    "BatteryHealthWarnPercent": 70,
+    "TempMinAgeDays": 2,
+    "EventLogDays": 7,
+    "EventLogMaxItems": 200
+  },
+  "Backup": {
+    "IncludeUserFolders": [
+      "Desktop",
+      "Documents",
+      "Pictures",
+      "Downloads",
+      "Music",
+      "Videos"
+    ],
+    "RobocopyRetries": 2,
+    "RobocopyWaitSeconds": 3,
+    "RobocopyThreads": 8
+  }
+}

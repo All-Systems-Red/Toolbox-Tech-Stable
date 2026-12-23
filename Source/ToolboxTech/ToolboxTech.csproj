@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>ToolboxTech</AssemblyName>
+    <RootNamespace>ToolboxTech</RootNamespace>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Version>2.2.0</Version>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <PublishTrimmed>false</PublishTrimmed>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="..\..\Engine\Modules\Core.ps1;..\..\Engine\Modules\Utilities.ps1;..\..\Engine\Modules\Hardware.ps1;..\..\Engine\Modules\Diagnostic.ps1;..\..\Engine\Modules\Network.ps1;..\..\Engine\Modules\Reports.ps1;..\..\Engine\Modules\Drivers.ps1;..\..\Engine\Modules\Printers.ps1;..\..\Engine\Modules\Users.ps1;..\..\Engine\Modules\Microsoft365.ps1;..\..\Engine\Modules\Backup.ps1;..\..\Engine\Modules\Maintenance.ps1">
+      <Link>Engine\Modules\%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+    </Content>
+    <Content Include="..\..\Engine\Config\Settings.json">
+      <Link>Engine\Config\Settings.json</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+    </Content>
+    <Content Include="..\..\Bridge\LocalActions.ps1">
+      <Link>Bridge\LocalActions.ps1</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+    </Content>
+    <Content Include="..\..\Bridge\GuiWorker.ps1">
+      <Link>Bridge\GuiWorker.ps1</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
+      <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
+    </Content>
+  </ItemGroup>
+</Project>

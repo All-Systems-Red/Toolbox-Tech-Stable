@@ -1,0 +1,10 @@
+dist/
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.log
+*.jsonl
+*.zip
+BUILD_OK.txt
