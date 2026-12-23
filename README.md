@@ -6,6 +6,8 @@ Projet personnel de J. Mouton — all.systems.red.free.fr. 26 outils disponibles
 
 Cette version conserve le périmètre RC1 validé en recette et le correctif graphique GUI-001. Le menu [E] Entra ID et les outils non raccordés sont retirés de la GUI. Aucune gestion Entra ID, Microsoft Graph, authentification cloud ou action d'administration de l'annuaire via le pont. Un compte Windows joint à Entra ID reste utilisable comme compte exécutant standard : ce n'est pas une intégration Entra.
 
+![Interface de Toolbox Tech v2.2 Portable Stable](docs/assets/toolbox-tech-stable.webp)
+
 ## 1. Compiler
 
 - Sur le PC Windows 11 x64 de recette avec le SDK .NET 10 x64, vérifier la provenance et le SHA-256 de l'archive, puis extraire dans un nouveau dossier local. Conserver les archives RC1 et GUI-001 séparément.
